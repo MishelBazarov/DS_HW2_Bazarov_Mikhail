@@ -93,7 +93,12 @@ def curves(selection, records):
                 )
             ax.axvline(row["best"]["epoch"], lw=1, color="#666666", alpha=0.5)
             ax.set(title=name, xlabel="Эпоха", ylabel=y_label)
-            ax.set_xticks(range(1, len(row["history"]) + 1))
+            last = len(row["history"])
+            stride = 5 if last >= 30 else 4
+            ticks = [1, *range(stride, last + 1, stride)]
+            if last - ticks[-1] >= 2:
+                ticks.append(last)
+            ax.set_xticks(ticks)
             ax.grid(axis="y", alpha=0.25)
             ax.legend()
     finish(fig, "learning_curves.png")
