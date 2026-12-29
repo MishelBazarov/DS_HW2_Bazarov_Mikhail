@@ -1,0 +1,77 @@
+{
+  "blocks": [
+    {
+      "block": "Блок 1",
+      "output": [
+        16,
+        48,
+        48
+      ],
+      "parameters": 464,
+      "receptive_field": 4,
+      "jump": 2
+    },
+    {
+      "block": "Блок 2",
+      "output": [
+        32,
+        24,
+        24
+      ],
+      "parameters": 4672,
+      "receptive_field": 10,
+      "jump": 4
+    },
+    {
+      "block": "Блок 3",
+      "output": [
+        64,
+        12,
+        12
+      ],
+      "parameters": 18560,
+      "receptive_field": 22,
+      "jump": 8
+    },
+    {
+      "block": "Блок 4",
+      "output": [
+        96,
+        6,
+        6
+      ],
+      "parameters": 55488,
+      "receptive_field": 46,
+      "jump": 16
+    },
+    {
+      "block": "Глобальный average pooling",
+      "output": [
+        96,
+        1,
+        1
+      ],
+      "parameters": 0,
+      "receptive_field": 96,
+      "jump": null
+    },
+    {
+      "block": "Линейная голова",
+      "output": [
+        37
+      ],
+      "parameters": 3589,
+      "receptive_field": 96,
+      "jump": null
+    }
+  ],
+  "feature_cell": [
+    3,
+    3
+  ],
+  "gradient_field": [
+    46,
+    46
+  ],
+  "parameters": 82773
+}

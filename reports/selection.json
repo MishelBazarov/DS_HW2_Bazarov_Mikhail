@@ -1,0 +1,6 @@
+{
+  "scratch": "cnn-none-100-s42-e40",
+  "transfer": "probe-geo-100-s42-e22",
+  "final": "probe-geo-100-s42-e22",
+  "seed": 42
+}

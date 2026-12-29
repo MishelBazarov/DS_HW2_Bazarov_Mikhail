@@ -1,0 +1,451 @@
+{
+  "test_size": 3669,
+  "test_class_counts": [
+    98,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    88,
+    99,
+    100,
+    100,
+    97,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    99,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    99,
+    100,
+    100,
+    100,
+    89,
+    100,
+    100
+  ],
+  "clean": {
+    "scratch": {
+      "accuracy": 0.2245843554101935,
+      "macro_f1": 0.21813420319395177
+    },
+    "final": {
+      "accuracy": 0.6535840828563642,
+      "macro_f1": 0.6550001071050078
+    }
+  },
+  "per_class_f1": {
+    "Abyssinian": 0.5792349726775956,
+    "american bulldog": 0.543778801843318,
+    "american pit bull terrier": 0.39572192513368987,
+    "basset hound": 0.7040816326530612,
+    "beagle": 0.5588235294117647,
+    "Bengal": 0.6666666666666666,
+    "Birman": 0.5280898876404494,
+    "Bombay": 0.7484662576687117,
+    "boxer": 0.559322033898305,
+    "British Shorthair": 0.5660377358490566,
+    "chihuahua": 0.5423728813559322,
+    "Egyptian Mau": 0.7692307692307693,
+    "english cocker spaniel": 0.6203703703703703,
+    "english setter": 0.6260869565217392,
+    "german shorthaired": 0.6790697674418604,
+    "great pyrenees": 0.6511627906976745,
+    "havanese": 0.6666666666666666,
+    "japanese chin": 0.7292817679558011,
+    "keeshond": 0.7701149425287356,
+    "leonberger": 0.8140703517587939,
+    "Maine Coon": 0.5700934579439252,
+    "miniature pinscher": 0.6551724137931034,
+    "newfoundland": 0.7872340425531915,
+    "Persian": 0.6766169154228856,
+    "pomeranian": 0.8066298342541437,
+    "pug": 0.8315789473684211,
+    "Ragdoll": 0.5167464114832536,
+    "Russian Blue": 0.5728155339805825,
+    "saint bernard": 0.7346938775510204,
+    "samoyed": 0.7947598253275109,
+    "scottish terrier": 0.7904761904761904,
+    "shiba inu": 0.6764705882352942,
+    "Siamese": 0.6519823788546255,
+    "Sphynx": 0.6268656716417911,
+    "staffordshire bull terrier": 0.39378238341968913,
+    "wheaten terrier": 0.6859903381642513,
+    "yorkshire terrier": 0.7444444444444445
+  },
+  "background": {
+    "foreground_only": {
+      "accuracy": 0.5761787953120742,
+      "macro_f1": 0.5827133115795665
+    },
+    "background_only": {
+      "accuracy": 0.04524393567729627,
+      "macro_f1": 0.0339344424657439
+    }
+  },
+  "errors": [
+    {
+      "target": "Russian Blue",
+      "prediction": "British Shorthair",
+      "count": 26,
+      "image": "Russian_Blue_201"
+    },
+    {
+      "target": "Birman",
+      "prediction": "Siamese",
+      "count": 23,
+      "image": "Birman_19"
+    },
+    {
+      "target": "american pit bull terrier",
+      "prediction": "staffordshire bull terrier",
+      "count": 20,
+      "image": "american_pit_bull_terrier_191"
+    },
+    {
+      "target": "Birman",
+      "prediction": "Ragdoll",
+      "count": 17,
+      "image": "Birman_196"
+    },
+    {
+      "target": "British Shorthair",
+      "prediction": "Russian Blue",
+      "count": 17,
+      "image": "British_Shorthair_263"
+    },
+    {
+      "target": "great pyrenees",
+      "prediction": "samoyed",
+      "count": 16,
+      "image": "great_pyrenees_196"
+    }
+  ],
+  "gradcam": [
+    {
+      "image": "Abyssinian_47",
+      "target": 0,
+      "prediction": 0,
+      "foreground_cam_mass": 0.6204987168312073,
+      "foreground_fraction": 0.5597873263888888
+    },
+    {
+      "image": "basset_hound_71",
+      "target": 3,
+      "prediction": 3,
+      "foreground_cam_mass": 0.5169379115104675,
+      "foreground_fraction": 0.4063585069444444
+    },
+    {
+      "image": "pomeranian_199",
+      "target": 24,
+      "prediction": 24,
+      "foreground_cam_mass": 0.6973593235015869,
+      "foreground_fraction": 0.640625
+    },
+    {
+      "image": "Birman_45",
+      "target": 6,
+      "prediction": 6,
+      "foreground_cam_mass": 0.5963602066040039,
+      "foreground_fraction": 0.5462239583333334
+    },
+    {
+      "image": "keeshond_72",
+      "target": 18,
+      "prediction": 18,
+      "foreground_cam_mass": 0.6427250504493713,
+      "foreground_fraction": 0.6150173611111112
+    },
+    {
+      "image": "Egyptian_Mau_86",
+      "target": 11,
+      "prediction": 11,
+      "foreground_cam_mass": 0.4308057129383087,
+      "foreground_fraction": 0.3951822916666667
+    },
+    {
+      "image": "great_pyrenees_27",
+      "target": 15,
+      "prediction": 15,
+      "foreground_cam_mass": 0.3466271162033081,
+      "foreground_fraction": 0.2994791666666667
+    },
+    {
+      "image": "leonberger_41",
+      "target": 19,
+      "prediction": 19,
+      "foreground_cam_mass": 0.6661956906318665,
+      "foreground_fraction": 0.5819227430555556
+    },
+    {
+      "image": "american_pit_bull_terrier_44",
+      "target": 2,
+      "prediction": 34,
+      "foreground_cam_mass": 0.17699892818927765,
+      "foreground_fraction": 0.17176649305555555
+    },
+    {
+      "image": "havanese_63",
+      "target": 16,
+      "prediction": 30,
+      "foreground_cam_mass": 0.4366728365421295,
+      "foreground_fraction": 0.4159071180555556
+    },
+    {
+      "image": "keeshond_80",
+      "target": 18,
+      "prediction": 30,
+      "foreground_cam_mass": 0.549680769443512,
+      "foreground_fraction": 0.4905598958333333
+    },
+    {
+      "image": "miniature_pinscher_26",
+      "target": 21,
+      "prediction": 8,
+      "foreground_cam_mass": 0.28158220648765564,
+      "foreground_fraction": 0.2468532986111111
+    },
+    {
+      "image": "keeshond_24",
+      "target": 18,
+      "prediction": 12,
+      "foreground_cam_mass": 0.24270497262477875,
+      "foreground_fraction": 0.1391059027777778
+    },
+    {
+      "image": "Abyssinian_221",
+      "target": 0,
+      "prediction": 5,
+      "foreground_cam_mass": 0.6350330710411072,
+      "foreground_fraction": 0.6041666666666666
+    },
+    {
+      "image": "Ragdoll_245",
+      "target": 26,
+      "prediction": 6,
+      "foreground_cam_mass": 0.7345966100692749,
+      "foreground_fraction": 0.6780598958333334
+    },
+    {
+      "image": "american_pit_bull_terrier_90",
+      "target": 2,
+      "prediction": 34,
+      "foreground_cam_mass": 0.722252607345581,
+      "foreground_fraction": 0.6742621527777778
+    }
+  ],
+  "timings": {
+    "scratch": {
+      "parameters": 82773,
+      "mps": {
+        "median_ms": 0.7578129880130291,
+        "p90_ms": 3.5020544077269737,
+        "input_size": 96,
+        "batch": 1,
+        "warmup": 20,
+        "repetitions": 100
+      },
+      "cpu": {
+        "median_ms": 1.4466249849647284,
+        "p90_ms": 1.7177579808048906,
+        "input_size": 96,
+        "batch": 1,
+        "warmup": 20,
+        "repetitions": 100
+      }
+    },
+    "final": {
+      "parameters": 11195493,
+      "mps": {
+        "median_ms": 3.9817289798520505,
+        "p90_ms": 5.694433662574738,
+        "input_size": 96,
+        "batch": 1,
+        "warmup": 20,
+        "repetitions": 100
+      },
+      "cpu": {
+        "median_ms": 7.76858301833272,
+        "p90_ms": 8.058220788370818,
+        "input_size": 96,
+        "batch": 1,
+        "warmup": 20,
+        "repetitions": 100
+      }
+    }
+  },
+  "robustness": [
+    {
+      "corruption": "blur",
+      "strength": 1,
+      "parameter": 0.8,
+      "scratch": {
+        "accuracy": 0.09157808667211774,
+        "macro_f1": 0.07136538044632261
+      },
+      "final": {
+        "accuracy": 0.5701826110656855,
+        "macro_f1": 0.5700143184514429
+      }
+    },
+    {
+      "corruption": "blur",
+      "strength": 2,
+      "parameter": 1.6,
+      "scratch": {
+        "accuracy": 0.050149904606159715,
+        "macro_f1": 0.024317274218748984
+      },
+      "final": {
+        "accuracy": 0.3671300081766149,
+        "macro_f1": 0.36784453971904146
+      }
+    },
+    {
+      "corruption": "blur",
+      "strength": 3,
+      "parameter": 3.2,
+      "scratch": {
+        "accuracy": 0.04551648950667757,
+        "macro_f1": 0.024173855066670608
+      },
+      "final": {
+        "accuracy": 0.14254565276642137,
+        "macro_f1": 0.13612122737283722
+      }
+    },
+    {
+      "corruption": "noise",
+      "strength": 1,
+      "parameter": 6,
+      "scratch": {
+        "accuracy": 0.16026165167620604,
+        "macro_f1": 0.1464521150152077
+      },
+      "final": {
+        "accuracy": 0.6094303624965931,
+        "macro_f1": 0.6091294407098493
+      }
+    },
+    {
+      "corruption": "noise",
+      "strength": 2,
+      "parameter": 14,
+      "scratch": {
+        "accuracy": 0.0771327337149087,
+        "macro_f1": 0.04983921931245234
+      },
+      "final": {
+        "accuracy": 0.48896156991005724,
+        "macro_f1": 0.489867430705887
+      }
+    },
+    {
+      "corruption": "noise",
+      "strength": 3,
+      "parameter": 28,
+      "scratch": {
+        "accuracy": 0.03979285908967021,
+        "macro_f1": 0.016174262334934783
+      },
+      "final": {
+        "accuracy": 0.30526028890705914,
+        "macro_f1": 0.30581749904513034
+      }
+    },
+    {
+      "corruption": "brightness",
+      "strength": 1,
+      "parameter": 0.8,
+      "scratch": {
+        "accuracy": 0.19760152630144454,
+        "macro_f1": 0.185258220715971
+      },
+      "final": {
+        "accuracy": 0.6410466067048242,
+        "macro_f1": 0.6425004320183072
+      }
+    },
+    {
+      "corruption": "brightness",
+      "strength": 2,
+      "parameter": 0.6,
+      "scratch": {
+        "accuracy": 0.12046879258653584,
+        "macro_f1": 0.10659016887649503
+      },
+      "final": {
+        "accuracy": 0.6206050695012265,
+        "macro_f1": 0.6232108368123589
+      }
+    },
+    {
+      "corruption": "brightness",
+      "strength": 3,
+      "parameter": 0.4,
+      "scratch": {
+        "accuracy": 0.0487871354592532,
+        "macro_f1": 0.025135364310423316
+      },
+      "final": {
+        "accuracy": 0.5761787953120742,
+        "macro_f1": 0.5794747753027416
+      }
+    },
+    {
+      "corruption": "jpeg",
+      "strength": 1,
+      "parameter": 60,
+      "scratch": {
+        "accuracy": 0.21504497138184792,
+        "macro_f1": 0.2074402899857156
+      },
+      "final": {
+        "accuracy": 0.5802671027527937,
+        "macro_f1": 0.5825877388532864
+      }
+    },
+    {
+      "corruption": "jpeg",
+      "strength": 2,
+      "parameter": 30,
+      "scratch": {
+        "accuracy": 0.20087217225402018,
+        "macro_f1": 0.19277516828931845
+      },
+      "final": {
+        "accuracy": 0.5036794766966476,
+        "macro_f1": 0.5097365164343577
+      }
+    },
+    {
+      "corruption": "jpeg",
+      "strength": 3,
+      "parameter": 12,
+      "scratch": {
+        "accuracy": 0.18315617334423548,
+        "macro_f1": 0.17412152115747576
+      },
+      "final": {
+        "accuracy": 0.3565004088307441,
+        "macro_f1": 0.36487153052411847
+      }
+    }
+  ]
+}
